@@ -1,0 +1,19 @@
+{
+ "join_survey": {
+  "kegiatan": "join_survey",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Setup base",
+    "gerakan": null,
+    "detik": 8
+   },
+   {
+    "langkah": "Ukur dengan rover",
+    "gerakan": null,
+    "detik": 10
+   }
+  ]
+ }
+}

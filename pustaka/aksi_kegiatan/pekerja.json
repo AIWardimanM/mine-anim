@@ -1,0 +1,31 @@
+{
+ "mengatur_lalu_lintas": {
+  "kegiatan": "keselamatan",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Beri aba-aba",
+    "gerakan": "pekerja.aba_aba",
+    "detik": 6
+   }
+  ]
+ },
+ "inspeksi": {
+  "kegiatan": "monitoring",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Berjalan",
+    "gerakan": "pekerja.jalan",
+    "detik": 6
+   },
+   {
+    "langkah": "Memeriksa",
+    "gerakan": "pekerja.inspeksi",
+    "detik": 8
+   }
+  ]
+ }
+}

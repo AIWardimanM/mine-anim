@@ -1,0 +1,1217 @@
+[
+ {
+  "id": "excavator",
+  "istilah": "Excavator",
+  "kategori": "A",
+  "definisi": "Alat gali-muat material.",
+  "aktivitas": "Loading overburden/batubara",
+  "pengawas": "GL Loading: jarak aman, posisi loading, produktivitas",
+  "status": "terisi"
+ },
+ {
+  "id": "small_excavator",
+  "istilah": "Small Excavator",
+  "kategori": "A",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "dozer",
+  "istilah": "Bulldozer",
+  "kategori": "A",
+  "definisi": "Alat dorong dan perata.",
+  "aktivitas": "Clearing, spreading, perapihan disposal",
+  "pengawas": "GL Disposal: tanggul, drainase, kestabilan",
+  "status": "terisi"
+ },
+ {
+  "id": "grader",
+  "istilah": "Grader",
+  "kategori": "A",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "compactor",
+  "istilah": "Compactor",
+  "kategori": "A",
+  "definisi": "Alat pemadat.",
+  "aktivitas": "Pemadatan jalan dan timbunan",
+  "pengawas": "Pengawas jalan: jumlah lintasan, kadar air",
+  "status": "terisi"
+ },
+ {
+  "id": "dump_truck",
+  "istilah": "Dump Truck (DT/HD)",
+  "kategori": "B",
+  "definisi": "Alat angkut material.",
+  "aktivitas": "Hauling dan dumping",
+  "pengawas": "GL Hauling/Dumping: antrean, kecepatan, tanggul",
+  "status": "terisi"
+ },
+ {
+  "id": "adt",
+  "istilah": "ADT",
+  "kategori": "B",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "light_vehicle",
+  "istilah": "Light Vehicle (LV)",
+  "kategori": "B",
+  "definisi": "Kendaraan ringan operasional.",
+  "aktivitas": "Inspeksi dan mobilisasi pengawas",
+  "pengawas": "Semua pengawas: radio dan izin masuk area",
+  "status": "terisi"
+ },
+ {
+  "id": "water_truck",
+  "istilah": "Water Truck",
+  "kategori": "B",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "fuel_truck",
+  "istilah": "Fuel Truck",
+  "kategori": "B",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "pompa",
+  "istilah": "Pompa",
+  "kategori": "C",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "booster",
+  "istilah": "Booster",
+  "kategori": "C",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "genset",
+  "istilah": "Genset",
+  "kategori": "C",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "tower_lamp",
+  "istilah": "Tower Lamp",
+  "kategori": "C",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "total_station",
+  "istilah": "Total Station",
+  "kategori": "D",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "aps",
+  "istilah": "APS",
+  "kategori": "D",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "prisma",
+  "istilah": "Prisma",
+  "kategori": "D",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "gps_handheld",
+  "istilah": "GPS Handheld",
+  "kategori": "D",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "gnss_rtk",
+  "istilah": "GNSS/RTK",
+  "kategori": "D",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "drone_uav",
+  "istilah": "Drone/UAV",
+  "kategori": "D",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "overburden",
+  "istilah": "Overburden",
+  "kategori": "E",
+  "definisi": "Material penutup di atas batubara.",
+  "aktivitas": "Stripping",
+  "pengawas": "GL Pit",
+  "status": "terisi"
+ },
+ {
+  "id": "top_soil",
+  "istilah": "Top Soil",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "sub_soil",
+  "istilah": "Sub Soil",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "spoil",
+  "istilah": "Spoil",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "paf",
+  "istilah": "PAF",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "naf",
+  "istilah": "NAF",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "lumpur",
+  "istilah": "Lumpur",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "clay",
+  "istilah": "Clay",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "kayu",
+  "istilah": "Kayu",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "batubara_rom",
+  "istilah": "Batubara ROM",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "fine_coal",
+  "istilah": "Fine Coal",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "reject_coal",
+  "istilah": "Reject Coal",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "pit",
+  "istilah": "Pit",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "ipd",
+  "istilah": "IPD",
+  "kategori": "F",
+  "definisi": "In Pit Dump: area timbunan di dalam pit.",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "terisi"
+ },
+ {
+  "id": "opd",
+  "istilah": "OPD",
+  "kategori": "F",
+  "definisi": "Out Pit Dump: area timbunan di luar pit.",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "terisi"
+ },
+ {
+  "id": "dob",
+  "istilah": "DOB",
+  "kategori": "F",
+  "definisi": "Disposal Operasional Bersama: area disposal yang dikerjakan 2 kontraktor.",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "terisi"
+ },
+ {
+  "id": "sob",
+  "istilah": "SOB",
+  "kategori": "F",
+  "definisi": "Sump Operasional Bersama: sump yang dikerjakan 2 kontraktor.",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "terisi"
+ },
+ {
+  "id": "disposal",
+  "istilah": "Disposal",
+  "kategori": "F",
+  "definisi": "Area penimbunan overburden.",
+  "aktivitas": "Dumping dan spreading",
+  "pengawas": "GL Disposal",
+  "status": "terisi"
+ },
+ {
+  "id": "stockpile",
+  "istilah": "Stockpile",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rom",
+  "istilah": "ROM",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "cpp",
+  "istilah": "CPP",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "crusher",
+  "istilah": "Crusher",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "settling_pond",
+  "istilah": "Settling Pond",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "sump",
+  "istilah": "Sump",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "open_channel",
+  "istilah": "Open Channel",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "gorong_gorong",
+  "istilah": "Gorong-gorong",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "spillway",
+  "istilah": "Spillway",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "bundwall",
+  "istilah": "Bundwall",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "safety_berm",
+  "istilah": "Safety Berm",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_hauling",
+  "istilah": "Jalan Hauling",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "loading_point",
+  "istilah": "Loading Point",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "dumping_point",
+  "istilah": "Dumping Point",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "truck_scale",
+  "istilah": "Truck Scale",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "nursery",
+  "istilah": "Nursery",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rl",
+  "istilah": "RL",
+  "kategori": "G",
+  "definisi": "Elevasi terhadap datum.",
+  "aktivitas": "Acuan target galian/timbunan",
+  "pengawas": "Surveyor",
+  "status": "terisi"
+ },
+ {
+  "id": "crest",
+  "istilah": "Crest",
+  "kategori": "G",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "crossfall",
+  "istilah": "Crossfall",
+  "kategori": "G",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "grade",
+  "istilah": "Grade",
+  "kategori": "G",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "boundary",
+  "istilah": "Boundary",
+  "kategori": "G",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "surface",
+  "istilah": "Surface",
+  "kategori": "G",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "seam",
+  "istilah": "Seam",
+  "kategori": "G",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "roof_floor",
+  "istilah": "Roof/Floor",
+  "kategori": "G",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "pit_limit",
+  "istilah": "Pit Limit",
+  "kategori": "G",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "stripping_ratio",
+  "istilah": "Stripping Ratio",
+  "kategori": "G",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "operator",
+  "istilah": "Operator",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "pengawas",
+  "istilah": "Pengawas",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "foreman",
+  "istilah": "Foreman",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "group_leader",
+  "istilah": "Group Leader",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "supervisor",
+  "istilah": "Supervisor",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "superintendent",
+  "istilah": "Superintendent",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "surveyor",
+  "istilah": "Surveyor",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "trafficman",
+  "istilah": "Trafficman",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "spotter",
+  "istilah": "Spotter",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "ktt",
+  "istilah": "KTT",
+  "kategori": "H",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "sop",
+  "istilah": "SOP",
+  "kategori": "I",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "std",
+  "istilah": "STD",
+  "kategori": "I",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "ink",
+  "istilah": "INK",
+  "kategori": "I",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "frm",
+  "istilah": "FRM",
+  "kategori": "I",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jsa",
+  "istilah": "JSA",
+  "kategori": "I",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rkab",
+  "istilah": "RKAB",
+  "kategori": "I",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "land_clearing",
+  "istilah": "Land Clearing",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "pengupasan_soil",
+  "istilah": "Pengupasan Soil",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "spreading_soil",
+  "istilah": "Spreading Soil",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "ob_removal",
+  "istilah": "OB Removal",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "loading",
+  "istilah": "Loading",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "hauling",
+  "istilah": "Hauling",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "dumping",
+  "istilah": "Dumping",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "coal_getting",
+  "istilah": "Coal Getting",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "coal_hauling",
+  "istilah": "Coal Hauling",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "crushing",
+  "istilah": "Crushing",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "washing",
+  "istilah": "Washing",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "blending",
+  "istilah": "Blending",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "dewatering",
+  "istilah": "Dewatering",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "drainase",
+  "istilah": "Drainase",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "maintenance_sump",
+  "istilah": "Maintenance Sump",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "maintenance_settling_pond",
+  "istilah": "Maintenance Settling Pond",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "stakeout",
+  "istilah": "Stakeout",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "sounding",
+  "istilah": "Sounding",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "join_survey",
+  "istilah": "Join Survey",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "sequence",
+  "istilah": "Sequence",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "monitoring",
+  "istilah": "Monitoring",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "reklamasi",
+  "istilah": "Reklamasi",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "pekerjaan_jalan",
+  "istilah": "Pekerjaan Jalan",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "keselamatan",
+  "istilah": "Keselamatan",
+  "kategori": "J",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "air_sump",
+  "istilah": "Air Sump",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "air_genangan",
+  "istilah": "Air Genangan",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "air_keruh",
+  "istilah": "Air Keruh",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "air_slurry",
+  "istilah": "Air Lumpur (Slurry)",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "lumpur_sump",
+  "istilah": "Lumpur Sump",
+  "kategori": "E",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_dua_arah",
+  "istilah": "Jalan Dua Arah",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_satu_arah",
+  "istilah": "Jalan Satu Arah",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_undulasi",
+  "istilah": "Jalan Undulasi",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_bergelombang",
+  "istilah": "Jalan Bergelombang",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_berlubang",
+  "istilah": "Jalan Berlubang",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_rutting",
+  "istilah": "Jalan Rutting",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_berlumpur",
+  "istilah": "Jalan Berlumpur",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_tanjakan",
+  "istilah": "Jalan Tanjakan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_tikungan",
+  "istilah": "Jalan Tikungan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "jalan_persimpangan",
+  "istilah": "Jalan Persimpangan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_berhenti",
+  "istilah": "Rambu Berhenti",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_beri_jalan",
+  "istilah": "Rambu Beri Jalan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_batas_kecepatan",
+  "istilah": "Rambu Batas Kecepatan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_dilarang_mendahului",
+  "istilah": "Rambu Dilarang Mendahului",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_klakson",
+  "istilah": "Rambu Klakson",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_wajib_apd",
+  "istilah": "Rambu Wajib Apd",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_hati_hati",
+  "istilah": "Rambu Hati Hati",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_tikungan",
+  "istilah": "Rambu Tikungan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_tanjakan",
+  "istilah": "Rambu Tanjakan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_turunan",
+  "istilah": "Rambu Turunan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_persimpangan",
+  "istilah": "Rambu Persimpangan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_perbaikan_jalan",
+  "istilah": "Rambu Perbaikan Jalan",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_gorong_gorong",
+  "istilah": "Rambu Gorong Gorong",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_batas_banjir",
+  "istilah": "Rambu Batas Banjir",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "rambu_area_blasting",
+  "istilah": "Rambu Area Blasting",
+  "kategori": "F",
+  "definisi": "(belum diisi)",
+  "aktivitas": "-",
+  "pengawas": "-",
+  "status": "belum"
+ },
+ {
+  "id": "gambut",
+  "istilah": "Gambut",
+  "kategori": "E",
+  "definisi": "Tanah dari timbunan bahan organik (sisa tumbuhan) yang belum terurai sempurna.",
+  "aktivitas": "Land clearing dan pengupasan",
+  "pengawas": "-",
+  "status": "terisi"
+ }
+]

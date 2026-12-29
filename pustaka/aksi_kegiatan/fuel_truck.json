@@ -1,0 +1,19 @@
+{
+ "pengisian_bbm": {
+  "kegiatan": "monitoring",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Parkir di titik aman",
+    "gerakan": null,
+    "detik": 4
+   },
+   {
+    "langkah": "Isi bahan bakar",
+    "gerakan": null,
+    "detik": 10
+   }
+  ]
+ }
+}

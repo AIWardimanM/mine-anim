@@ -1,0 +1,19 @@
+{
+ "pemadatan": {
+  "kegiatan": "pekerjaan_jalan",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Lintasan maju",
+    "gerakan": "compactor.padat",
+    "detik": 6
+   },
+   {
+    "langkah": "Lintasan mundur",
+    "gerakan": "compactor.padat",
+    "detik": 6
+   }
+  ]
+ }
+}

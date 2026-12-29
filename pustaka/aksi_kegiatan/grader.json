@@ -1,0 +1,24 @@
+{
+ "perawatan_jalan": {
+  "kegiatan": "pekerjaan_jalan",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Turunkan blade",
+    "gerakan": null,
+    "detik": 3
+   },
+   {
+    "langkah": "Ratakan permukaan",
+    "gerakan": null,
+    "detik": 10
+   },
+   {
+    "langkah": "Angkat blade",
+    "gerakan": null,
+    "detik": 3
+   }
+  ]
+ }
+}

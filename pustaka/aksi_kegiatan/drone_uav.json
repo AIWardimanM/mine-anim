@@ -1,0 +1,24 @@
+{
+ "pemetaan": {
+  "kegiatan": "monitoring",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Lepas landas",
+    "gerakan": null,
+    "detik": 4
+   },
+   {
+    "langkah": "Terbang jalur foto",
+    "gerakan": null,
+    "detik": 15
+   },
+   {
+    "langkah": "Mendarat",
+    "gerakan": null,
+    "detik": 4
+   }
+  ]
+ }
+}

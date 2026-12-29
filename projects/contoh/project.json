@@ -1,0 +1,262 @@
+{
+ "name": "Contoh",
+ "crs": "UTM (fiktif)",
+ "startDate": "2027-01-09",
+ "days": 60,
+ "daysPerSecond": 2,
+ "cell": 5,
+ "exaggeration": 1.5,
+ "phases": [
+  {
+   "id": "JALAN",
+   "type": "road",
+   "title": "Pembuatan jalan tambang",
+   "desc": "Gali-timbun dan perkerasan",
+   "start": 0,
+   "end": 18,
+   "line": [
+    [
+     500000,
+     400050
+    ],
+    [
+     500090,
+     400070
+    ],
+    [
+     500160,
+     400120
+    ],
+    [
+     500220,
+     400150
+    ]
+   ],
+   "width": 16,
+   "z0": 101,
+   "z1": 107
+  },
+  {
+   "id": "CLEARING",
+   "type": "clearing",
+   "title": "Land clearing",
+   "desc": "Pembersihan vegetasi",
+   "start": 14,
+   "end": 26,
+   "polygon": [
+    [
+     500210,
+     400120
+    ],
+    [
+     500330,
+     400120
+    ],
+    [
+     500340,
+     400220
+    ],
+    [
+     500220,
+     400230
+    ]
+   ]
+  },
+  {
+   "id": "CUT",
+   "type": "cut",
+   "title": "Cut area pad",
+   "desc": "Galian ke RL 107",
+   "start": 24,
+   "end": 44,
+   "polygon": [
+    [
+     500210,
+     400120
+    ],
+    [
+     500330,
+     400120
+    ],
+    [
+     500340,
+     400220
+    ],
+    [
+     500220,
+     400230
+    ]
+   ],
+   "targetRL": 107
+  },
+  {
+   "id": "FILL",
+   "type": "fill",
+   "title": "Timbunan disposal",
+   "desc": "Material ke disposal",
+   "start": 30,
+   "end": 50,
+   "polygon": [
+    [
+     500090,
+     400160
+    ],
+    [
+     500170,
+     400160
+    ],
+    [
+     500170,
+     400230
+    ],
+    [
+     500090,
+     400230
+    ]
+   ],
+   "targetRL": 110
+  },
+  {
+   "id": "STOCK",
+   "type": "coal",
+   "title": "Penumpukan batubara",
+   "desc": "Stockpile di pad",
+   "start": 48,
+   "end": 60,
+   "polygon": [
+    [
+     500240,
+     400145
+    ],
+    [
+     500300,
+     400145
+    ],
+    [
+     500300,
+     400200
+    ],
+    [
+     500240,
+     400200
+    ]
+   ],
+   "targetRL": 113
+  }
+ ],
+ "units": [
+  {
+   "code": "DZ-01",
+   "asset": "dozer",
+   "start": 0,
+   "end": 60,
+   "speed": 0.15,
+   "path": [
+    [
+     500000,
+     400050
+    ],
+    [
+     500090,
+     400070
+    ],
+    [
+     500160,
+     400120
+    ],
+    [
+     500220,
+     400150
+    ]
+   ]
+  },
+  {
+   "code": "EX-01",
+   "asset": "excavator",
+   "start": 14,
+   "end": 60,
+   "speed": 0.05,
+   "path": [
+    [
+     500230,
+     400150
+    ],
+    [
+     500280,
+     400180
+    ]
+   ]
+  },
+  {
+   "code": "DT-01",
+   "asset": "dump_truck",
+   "start": 24,
+   "end": 60,
+   "speed": 0.3,
+   "path": [
+    [
+     500230,
+     400160
+    ],
+    [
+     500170,
+     400125
+    ],
+    [
+     500130,
+     400180
+    ]
+   ]
+  },
+  {
+   "code": "CP-01",
+   "asset": "compactor",
+   "start": 6,
+   "end": 50,
+   "speed": 0.25,
+   "path": [
+    [
+     500000,
+     400050
+    ],
+    [
+     500090,
+     400070
+    ],
+    [
+     500160,
+     400120
+    ],
+    [
+     500220,
+     400150
+    ]
+   ]
+  },
+  {
+   "code": "LV-01",
+   "asset": "light_vehicle",
+   "start": 0,
+   "end": 60,
+   "speed": 0.2,
+   "path": [
+    [
+     500000,
+     400050
+    ],
+    [
+     500090,
+     400070
+    ],
+    [
+     500160,
+     400120
+    ],
+    [
+     500220,
+     400150
+    ]
+   ]
+  }
+ ]
+}

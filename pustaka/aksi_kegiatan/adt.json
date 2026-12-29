@@ -1,0 +1,29 @@
+{
+ "hauling": {
+  "kegiatan": "hauling",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Dimuati",
+    "gerakan": null,
+    "detik": 10
+   },
+   {
+    "langkah": "Angkut",
+    "gerakan": null,
+    "detik": 12
+   },
+   {
+    "langkah": "Dumping",
+    "gerakan": null,
+    "detik": 8
+   },
+   {
+    "langkah": "Kembali",
+    "gerakan": null,
+    "detik": 10
+   }
+  ]
+ }
+}

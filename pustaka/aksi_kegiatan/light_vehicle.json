@@ -1,0 +1,19 @@
+{
+ "inspeksi": {
+  "kegiatan": "monitoring",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Menuju lokasi",
+    "gerakan": "light_vehicle.jalan",
+    "detik": 8
+   },
+   {
+    "langkah": "Berhenti dan periksa",
+    "gerakan": null,
+    "detik": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "target": {
+  "kegiatan": "stakeout",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Posisikan di titik",
+    "gerakan": null,
+    "detik": 5
+   }
+  ]
+ }
+}

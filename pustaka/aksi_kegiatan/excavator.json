@@ -1,0 +1,55 @@
+{
+ "loading_ob": {
+  "kegiatan": "ob_removal",
+  "status": "draf",
+  "sumber": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9783952",
+  "langkah": [
+   {
+    "langkah": "Gali",
+    "gerakan": "excavator.gali_muat",
+    "detik": 10
+   }
+  ]
+ },
+ "coal_getting": {
+  "kegiatan": "coal_getting",
+  "status": "draf",
+  "sumber": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9783952",
+  "langkah": [
+   {
+    "langkah": "Gali batubara",
+    "gerakan": "excavator.gali_muat",
+    "detik": 10
+   }
+  ]
+ },
+ "land_clearing": {
+  "kegiatan": "land_clearing",
+  "status": "draf",
+  "sumber": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9783952",
+  "langkah": [
+   {
+    "langkah": "Dorong/cabut vegetasi",
+    "gerakan": null,
+    "detik": 8
+   },
+   {
+    "langkah": "Tumpuk material",
+    "gerakan": "excavator.gali_muat",
+    "detik": 10
+   }
+  ]
+ },
+ "maintenance_sump": {
+  "kegiatan": "maintenance_sump",
+  "status": "draf",
+  "sumber": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9783952",
+  "langkah": [
+   {
+    "langkah": "Keruk lumpur",
+    "gerakan": "excavator.gali_muat",
+    "detik": 10
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "stakeout": {
+  "kegiatan": "stakeout",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Setup alat",
+    "gerakan": null,
+    "detik": 6
+   },
+   {
+    "langkah": "Bidik prisma",
+    "gerakan": null,
+    "detik": 4
+   },
+   {
+    "langkah": "Tandai titik",
+    "gerakan": null,
+    "detik": 4
+   }
+  ]
+ }
+}

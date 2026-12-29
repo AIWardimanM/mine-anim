@@ -1,0 +1,14 @@
+{
+ "dewatering": {
+  "kegiatan": "dewatering",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Dorong aliran",
+    "gerakan": null,
+    "detik": 20
+   }
+  ]
+ }
+}

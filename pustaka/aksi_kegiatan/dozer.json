@@ -1,0 +1,41 @@
+{
+ "spreading": {
+  "kegiatan": "spreading_soil",
+  "status": "draf",
+  "sumber": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5875854",
+  "langkah": [
+   {
+    "langkah": "Ambil material",
+    "gerakan": "dozer.dorong",
+    "detik": 5
+   },
+   {
+    "langkah": "Dorong dan sebar",
+    "gerakan": "dozer.dorong",
+    "detik": 5
+   },
+   {
+    "langkah": "Mundur",
+    "gerakan": null,
+    "detik": 4
+   }
+  ]
+ },
+ "clearing": {
+  "kegiatan": "land_clearing",
+  "status": "draf",
+  "sumber": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5875854",
+  "langkah": [
+   {
+    "langkah": "Dorong vegetasi",
+    "gerakan": "dozer.dorong",
+    "detik": 5
+   },
+   {
+    "langkah": "Mundur",
+    "gerakan": null,
+    "detik": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "hauling_ob": {
+  "kegiatan": "hauling",
+  "status": "draf",
+  "sumber": "https://sites.google.com/site/hellobenchen/home/wiki/mining/open-cut-truck-cycle-load-haul-cycle",
+  "langkah": [
+   {
+    "langkah": "Atur posisi muat",
+    "gerakan": "dump_truck.jalan",
+    "detik": 4
+   },
+   {
+    "langkah": "Dimuati",
+    "gerakan": null,
+    "detik": 10
+   },
+   {
+    "langkah": "Angkut isi",
+    "gerakan": "dump_truck.jalan",
+    "detik": 12
+   },
+   {
+    "langkah": "Atur posisi buang",
+    "gerakan": "dump_truck.jalan",
+    "detik": 4
+   },
+   {
+    "langkah": "Dumping",
+    "gerakan": "dump_truck.dumping",
+    "detik": 8
+   },
+   {
+    "langkah": "Kembali kosong",
+    "gerakan": "dump_truck.jalan",
+    "detik": 10
+   }
+  ]
+ },
+ "coal_hauling": {
+  "kegiatan": "coal_hauling",
+  "status": "draf",
+  "sumber": "https://sites.google.com/site/hellobenchen/home/wiki/mining/open-cut-truck-cycle-load-haul-cycle",
+  "langkah": [
+   {
+    "langkah": "Dimuati",
+    "gerakan": null,
+    "detik": 10
+   },
+   {
+    "langkah": "Angkut isi",
+    "gerakan": "dump_truck.jalan",
+    "detik": 12
+   },
+   {
+    "langkah": "Dumping",
+    "gerakan": "dump_truck.dumping",
+    "detik": 8
+   },
+   {
+    "langkah": "Kembali kosong",
+    "gerakan": "dump_truck.jalan",
+    "detik": 10
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "penerangan": {
+  "kegiatan": "keselamatan",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Tegakkan tiang",
+    "gerakan": null,
+    "detik": 5
+   },
+   {
+    "langkah": "Menyala",
+    "gerakan": null,
+    "detik": 20
+   }
+  ]
+ }
+}

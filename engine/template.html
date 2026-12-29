@@ -1,0 +1,74 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0;background:#111;color:#eee;font:14px sans-serif}canvas{width:100%;display:block;touch-action:none}
+.bar{display:flex;gap:6px;padding:8px;flex-wrap:wrap}input{flex:1;min-width:150px}#info{padding:8px}</style>
+<canvas id="c" width="1280" height="720"></canvas>
+<div class="bar"><button id="play">⏸</button><input id="t" type="range" min="0" step="0.1"><button id="rec">⏺ Rekam</button><button id="gl">📖 Glosarium</button></div><div id="info">Ketuk label unit untuk penjelasan.</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script>/*ASSETS*/</script>
+<script>
+(async()=>{const P=/*DATA*/null;window.JARAK_LOD=P.scenario.jarakLOD;await siapkan(P.models);const G=P.grid,S=P.scenario,GL=P.glossary,$=i=>document.getElementById(i);
+const R=new THREE.WebGLRenderer({antialias:true});R.setSize(1280,720,false);
+const sc=new THREE.Scene();sc.background=new THREE.Color(0x14261a);
+sc.add(new THREE.HemisphereLight(0xffffff,0x334422,.8));const sun=new THREE.DirectionalLight(0xffffff,.6);sun.position.set(1,2,1);sc.add(sun);
+const cam=new THREE.PerspectiveCamera(40,16/9,1,9000),ex=S.exaggeration||1.5,z0=Math.min(...G.z);
+const W=(G.nx-1)*G.cell,H=(G.ny-1)*G.cell,Ye=z=>(z-z0)*ex,V=(x,y,z)=>new THREE.Vector3(x-W/2,Ye(z),-(y-H/2));
+const geo=new THREE.PlaneGeometry(W,H,G.nx-1,G.ny-1);geo.rotateX(-Math.PI/2);
+const col=new Float32Array(G.nx*G.ny*3);geo.setAttribute('color',new THREE.BufferAttribute(col,3));
+sc.add(new THREE.Mesh(geo,new THREE.MeshLambertMaterial({vertexColors:true,flatShading:true})));
+const pts=G.z.map((z,i)=>[(i%G.nx)*G.cell,Math.floor(i/G.nx)*G.cell]);
+function inside(p,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const a=poly[i],b=poly[j];if((a[1]>p[1])!=(b[1]>p[1])&&p[0]<(b[0]-a[0])*(p[1]-a[1])/(b[1]-a[1])+a[0])c=!c}return c}
+function along(line,f){const L=line.slice(1).map((p,i)=>Math.hypot(p[0]-line[i][0],p[1]-line[i][1]));let d=f*L.reduce((a,b)=>a+b,0),i=0;while(i<L.length-1&&d>L[i])d-=L[i++];const k=L[i]?d/L[i]:0,a=line[i],b=line[i+1];return[a[0]+(b[0]-a[0])*k,a[1]+(b[1]-a[1])*k,Math.atan2(b[1]-a[1],b[0]-a[0])]}
+function zAt(x,y){const c=v=>Math.max(0,v),i=Math.min(G.nx-1,c(Math.round(x/G.cell))),j=Math.min(G.ny-1,c(Math.round(y/G.cell)));return cur[(G.ny-1-j)*G.nx+i]}
+// grid disimpan dari utara ke selatan
+pts.forEach(p=>p[1]=H-p[1]);
+for(const f of S.phases){f.cells=[];if(f.line){const n=200;pts.forEach((p,i)=>{for(let k=0;k<=n;k++){const q=along(f.line,k/n);if(Math.hypot(p[0]-q[0],p[1]-q[1])<=f.width/2){f.cells.push([i,k/n]);break}}})}else pts.forEach((p,i)=>{if(inside(p,f.polygon))f.cells.push([i,0])})}
+let cur=G.z.slice();
+const trees=[];for(let i=0;i<pts.length;i++){const r=Math.sin(i*91.7)*43758.5;if(r-Math.floor(r)<(S.treeDensity??.35))trees.push(i)}
+const jenis=S.vegetasi||HABITAT.hutan,hutan=jenis.map((id,j)=>{const ids=trees.filter((_,n)=>n%jenis.length===j),m=new THREE.InstancedMesh(geoPohon(id),MAT_POHON(),ids.length);m.frustumCulled=false;sc.add(m);return{ids,m}});
+const roboh={};for(const f of S.phases)if(f.type==='clearing')for(const[i]of f.cells){const w=f.start+(i%97)/97*(f.end-f.start);if(roboh[i]===undefined||w<roboh[i])roboh[i]=w}
+const units=S.units.map(u=>{const dasar=(P.catalog[u.asset]||{}).dasar||u.asset,o=new THREE.Group();o.add(buatAset(u.asset,P.catalog,P.seragam[u.perusahaan],u.perusahaan));o.scale.setScalar(S.unitScale||1.6);sc.add(o);return{...u,dasar,o}});
+let cutV=0,fillV=0;
+const DEF={excavator:'gali_muat',dump_truck:'jalan',dozer:'dorong',compactor:'padat',light_vehicle:'jalan',pekerja:'jalan'};
+function update(t){
+ cur=G.z.slice();cutV=fillV=0;const color=G.z.map(()=>0x3d6b2f),cleared=new Set();
+ for(const f of S.phases){const k=Math.min(1,Math.max(0,(t-f.start)/(f.end-f.start)));if(!k)continue;
+  for(const[i,s]of f.cells){
+   if(f.type==='clearing'){if(s<=k&&(i%97)/97<=k){cleared.add(i);color[i]=0x8a5a32}continue}
+   let target=f.targetRL,w=k;
+   if(f.type==='road'){if(s>k)continue;w=1;target=f.z0+(f.z1-f.z0)*s;color[i]=0x8c8c8c}
+   else color[i]=f.type==='cut'?0xc4622d:f.type==='coal'?0x1b1b1b:0xc9a45c;
+   let d=(target-cur[i])*w;if(f.type==='cut')d=Math.min(0,d);if(f.type==='fill'||f.type==='coal')d=Math.max(0,d);
+   cur[i]+=d;cleared.add(i);if(d<0)cutV-=d*G.cell**2;else fillV+=d*G.cell**2}}
+ const pos=geo.attributes.position,c=new THREE.Color();
+ cur.forEach((z,i)=>{pos.setY(i,Ye(z));c.set(color[i]).toArray(col,i*3)});pos.needsUpdate=geo.attributes.color.needsUpdate=true;geo.computeVertexNormals();
+ const d=new THREE.Object3D();d.rotation.order='YXZ';for(const{ids,m}of hutan){ids.forEach((i,n)=>{const w=roboh[i],jatuh=w!==undefined&&t>=w,hilang=jatuh?t>w+(S.lamaRebah??5):cleared.has(i);
+  d.position.copy(V(pts[i][0],pts[i][1],cur[i]));d.rotation.set(jatuh?sudutRebah((t-w)/(S.lamaJatuh??1.5)):0,i*2.4,0);d.scale.setScalar(hilang?0:G.cell/7*(.8+(i%5)*.1));d.updateMatrix();m.setMatrixAt(n,d.matrix)});m.instanceMatrix.needsUpdate=true}
+ for(const u of units){u.o.visible=t>=u.start&&t<=u.end;let k=((t-u.start)*(u.speed||.25))%2;const back=k>1;if(back)k=2-k;
+  const q=along(u.path,k);u.o.position.copy(V(q[0],q[1],zAt(q[0],q[1])));u.o.rotation.y=q[2]+(back?Math.PI:0);const s=performance.now()/1000;let id=u.dasar+'.'+(u.gerak||DEF[u.dasar]);const ak=P.aksi[u.dasar+'.'+u.aksi];if(ak){let k=s%ak.langkah.reduce((a,l)=>a+l.detik,0);id=ak.langkah.find(l=>(k-=l.detik)<0).gerakan}gerak(u.o,P.motions[id],s)}
+}
+let az=.6,dist=Math.max(W,H)*1.1,drag,down;const tgt=new THREE.Vector3(),c2=$('c'),x=c2.getContext('2d');
+c2.onpointerdown=e=>{drag=e.clientX;down=e.clientX};onpointerup=()=>drag=null;onpointermove=e=>{if(drag!=null){az-=(e.clientX-drag)*.008;drag=e.clientX}};
+c2.onwheel=e=>{e.preventDefault();dist*=e.deltaY>0?1.1:.9};
+const term=id=>GL.find(g=>g.id===id),show=g=>g&&($('info').innerHTML=`<b>${g.istilah}</b> — ${g.definisi}<br>Aktivitas: ${g.aktivitas}<br>Pengawas: ${g.pengawas}`);
+let marks=[];c2.onclick=e=>{if(Math.abs(e.clientX-down)>5)return;const r=c2.getBoundingClientRect(),px=(e.clientX-r.left)*1280/r.width,py=(e.clientY-r.top)*720/r.height;const m=marks.find(m=>Math.hypot(m.x-px,m.y-py)<45);if(m)show(term(m.id))};
+$('gl').onclick=()=>$('info').innerHTML=GL.map(g=>`<p><b>${g.istilah}</b>: ${g.definisi}</p>`).join('');
+function hud(t){x.drawImage(R.domElement,0,0);const f=S.phases.filter(f=>t>=f.start&&t<f.end).pop()||S.phases[S.phases.length-1];
+ const card=(a,b,w,h)=>{x.fillStyle='#fffffff0';x.fillRect(a,b,w,h);x.fillStyle='#153'};
+ card(20,20,620,80);x.font='bold 28px sans-serif';x.fillText(f.title,36,55);x.font='18px sans-serif';x.fillText(f.desc||'',36,84,590);
+ card(1000,20,260,150);const dt=new Date(S.startDate);dt.setDate(dt.getDate()+Math.floor(t));x.font='bold 24px sans-serif';x.fillText(dt.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}),1016,52);
+ x.font='18px sans-serif';[`Hari ${Math.floor(t)}/${S.days}`,`Cut  ${Math.round(cutV).toLocaleString('id-ID')} m³`,`Fill  ${Math.round(fillV).toLocaleString('id-ID')} m³`,`Progres ${Math.round(t/S.days*100)}%`].forEach((s,i)=>x.fillText(s,1016,82+i*25));
+ const w=1240/S.phases.length;S.phases.forEach((p,i)=>{card(20+i*w,675,w-6,30);x.fillStyle='#e8871e';x.fillRect(20+i*w,700,(w-6)*Math.min(1,Math.max(0,(t-p.start)/(p.end-p.start))),5);x.fillStyle='#153';x.font='14px sans-serif';x.fillText(p.id,28+i*w,695,w-20)});
+ marks=[];for(const u of units){if(!u.o.visible)continue;const v=u.o.position.clone();v.y+=12;v.project(cam);const a=(v.x+1)*640,b=(1-v.y)*360;marks.push({x:a,y:b,id:u.dasar});x.fillStyle='#123';x.fillRect(a-32,b-13,64,24);x.fillStyle='#fff';x.font='14px sans-serif';x.fillText(u.code,a-24,b+5)}
+ x.fillStyle='#fff';x.font='12px sans-serif';x.fillText(`Skala vertikal ${ex}x · ilustrasi`,20,665);
+ const p=f.line?f.line[Math.floor(f.line.length/2)]:f.polygon[0];tgt.lerp(V(p[0],p[1],zAt(p[0],p[1])).multiplyScalar(.5),.03)}
+let t=0,on=true,last=performance.now();$('t').max=S.days;$('t').oninput=e=>{t=+e.target.value;on=false;$('play').textContent='▶'};
+$('play').onclick=()=>{on=!on;$('play').textContent=on?'⏸':'▶'};
+$('rec').onclick=()=>{if(!window.MediaRecorder||!c2.captureStream){$('info').textContent='Perekaman tidak didukung di sini, buka di Chrome/Edge laptop.';return}
+ const type=['video/mp4','video/webm'].find(m=>MediaRecorder.isTypeSupported(m)),r=new MediaRecorder(c2.captureStream(30),{mimeType:type,videoBitsPerSecond:8e6}),b=[];
+ r.ondataavailable=e=>b.push(e.data);r.onstop=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(b,{type}));a.download='animasi.'+type.split('/')[1];a.click()};
+ t=0;on=true;r.start();const iv=setInterval(()=>{if(t>=S.days){r.stop();clearInterval(iv)}},200)};
+(function loop(now){const d=Math.min(.1,(now-last)/1000||0);last=now;if(on){t=Math.min(S.days,t+d*(S.daysPerSecond||2));$('t').value=t}
+ update(t);cam.position.set(tgt.x+Math.sin(az)*dist*.6,tgt.y+dist*.7,tgt.z+Math.cos(az)*dist*.6);cam.lookAt(tgt);cam.updateMatrixWorld();R.render(sc,cam);hud(t);requestAnimationFrame(loop)})(last);
+})();
+</script>

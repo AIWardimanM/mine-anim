@@ -1,0 +1,19 @@
+{
+ "penyiraman": {
+  "kegiatan": "pekerjaan_jalan",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Isi air",
+    "gerakan": null,
+    "detik": 8
+   },
+   {
+    "langkah": "Siram jalan",
+    "gerakan": null,
+    "detik": 12
+   }
+  ]
+ }
+}

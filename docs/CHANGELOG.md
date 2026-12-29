@@ -1,0 +1,15 @@
+# Changelog
+- 2026-12-28: kerangka tim, panduan Claude, pemeriksa data.
+- 2026-12-28: alat kompres DXF/TIFF, folder aset per kategori.
+- 2026-12-28: struktur kategori A-J (folder, katalog, glosarium).
+- 2026-12-28: aturan penamaan, rig alat dan pekerja, motions.json, preview aset.
+- 2026-12-28: template kasar per tipe (PC, D, HD) dari dokumen PRD/ENG.
+- 2026-12-29: folder pustaka (glosarium, gerakan_dasar, aksi_kegiatan).
+- 2026-12-29: aset peta Indonesia 2D (SVG) dan 3D (GLB).
+- 2026-12-29: peta 38 provinsi dengan zoom; aset dummy untuk seluruh katalog.
+- 2026-12-29: pemuat GLB dan ringkasan repo otomatis.
+- 2026-12-29: gundukan bisa digali, air dan lumpur beriak, adegan uji gali-muat.
+- 2026-12-29: aset jalan tambang (10 bentuk) dan 15 rambu ilustrasi.
+- 2026-12-29: tools/impor_model.py untuk unduhan Sketchfab.
+- 2026-12-29: model mutu HD/LD dan pilihan auto.
+- 2026-12-29: gambut, 8 jenis vegetasi, pohon tumbang saat land clearing.

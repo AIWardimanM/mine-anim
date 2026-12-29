@@ -1,0 +1,14 @@
+{
+ "monitoring": {
+  "kegiatan": "monitoring",
+  "status": "draf",
+  "sumber": "pengetahuan umum, belum diverifikasi",
+  "langkah": [
+   {
+    "langkah": "Bidik target otomatis",
+    "gerakan": null,
+    "detik": 6
+   }
+  ]
+ }
+}
