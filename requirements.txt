@@ -1,0 +1,8 @@
+numpy
+scipy
+ezdxf
+rasterio
+pillow
+trimesh
+shapely
+mapbox_earcut
