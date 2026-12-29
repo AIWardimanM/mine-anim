@@ -1,0 +1,24 @@
+# F. Area dan infrastruktur
+File .glb. Daftar:
+- Pit
+- IPD
+- OPD
+- DOB
+- SOB
+- Disposal
+- Stockpile
+- ROM
+- CPP
+- Crusher
+- Settling Pond
+- Sump
+- Open Channel
+- Gorong-gorong
+- Spillway
+- Bundwall
+- Safety Berm
+- Jalan Hauling
+- Loading Point
+- Dumping Point
+- Truck Scale
+- Nursery

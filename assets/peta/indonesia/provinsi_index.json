@@ -1,0 +1,572 @@
+[
+ {
+  "id": "sulawesi_tengah",
+  "kode": "72",
+  "nama": "Sulawesi Tengah",
+  "pusat": [
+   119.939,
+   -0.958
+  ],
+  "batas": [
+   119.428,
+   -3.612,
+   123.613,
+   1.356
+  ]
+ },
+ {
+  "id": "sulawesi_barat",
+  "kode": "76",
+  "nama": "Sulawesi Barat",
+  "pusat": [
+   119.481,
+   -2.149
+  ],
+  "batas": [
+   118.757,
+   -3.563,
+   119.872,
+   -0.85
+  ]
+ },
+ {
+  "id": "sulawesi_selatan",
+  "kode": "73",
+  "nama": "Sulawesi Selatan",
+  "pusat": [
+   119.981,
+   -3.857
+  ],
+  "batas": [
+   119.354,
+   -7.397,
+   121.784,
+   -1.948
+  ]
+ },
+ {
+  "id": "papua_tengah",
+  "kode": "91",
+  "nama": "Papua Tengah",
+  "pusat": [
+   136.537,
+   -3.932
+  ],
+  "batas": [
+   134.586,
+   -5.218,
+   138.354,
+   -2.706
+  ]
+ },
+ {
+  "id": "papua_barat",
+  "kode": "92",
+  "nama": "Papua Barat",
+  "pusat": [
+   134.032,
+   -2.486
+  ],
+  "batas": [
+   131.951,
+   -4.252,
+   135.198,
+   -0.72
+  ]
+ },
+ {
+  "id": "gorontalo",
+  "kode": "75",
+  "nama": "Gorontalo",
+  "pusat": [
+   122.238,
+   0.684
+  ],
+  "batas": [
+   121.166,
+   0.32,
+   123.533,
+   1.039
+  ]
+ },
+ {
+  "id": "riau",
+  "kode": "14",
+  "nama": "Riau",
+  "pusat": [
+   101.595,
+   0.701
+  ],
+  "batas": [
+   100.053,
+   -1.124,
+   103.809,
+   2.548
+  ]
+ },
+ {
+  "id": "papua_selatan",
+  "kode": "91",
+  "nama": "Papua Selatan",
+  "pusat": [
+   139.905,
+   -6.854
+  ],
+  "batas": [
+   137.641,
+   -9.126,
+   141.02,
+   -4.567
+  ]
+ },
+ {
+  "id": "daerah_istimewa_yogyakarta",
+  "kode": "34",
+  "nama": "Daerah Istimewa Yogyakarta",
+  "pusat": [
+   110.401,
+   -7.853
+  ],
+  "batas": [
+   110.004,
+   -8.203,
+   110.835,
+   -7.541
+  ]
+ },
+ {
+  "id": "sumatera_barat",
+  "kode": "13",
+  "nama": "Sumatera Barat",
+  "pusat": [
+   100.759,
+   -0.681
+  ],
+  "batas": [
+   98.597,
+   -3.347,
+   101.884,
+   0.891
+  ]
+ },
+ {
+  "id": "dki_jakarta",
+  "kode": "31",
+  "nama": "DKI Jakarta",
+  "pusat": [
+   106.836,
+   -6.244
+  ],
+  "batas": [
+   106.687,
+   -6.35,
+   106.97,
+   -6.09
+  ]
+ },
+ {
+  "id": "maluku",
+  "kode": "81",
+  "nama": "Maluku",
+  "pusat": [
+   130.18,
+   -3.318
+  ],
+  "batas": [
+   125.807,
+   -8.345,
+   134.874,
+   -2.774
+  ]
+ },
+ {
+  "id": "bengkulu",
+  "kode": "17",
+  "nama": "Bengkulu",
+  "pusat": [
+   102.441,
+   -3.573
+  ],
+  "batas": [
+   101.022,
+   -5.485,
+   103.79,
+   -2.289
+  ]
+ },
+ {
+  "id": "lampung",
+  "kode": "18",
+  "nama": "Lampung",
+  "pusat": [
+   105.115,
+   -4.825
+  ],
+  "batas": [
+   103.596,
+   -5.943,
+   105.913,
+   -3.733
+  ]
+ },
+ {
+  "id": "papua",
+  "kode": "91",
+  "nama": "Papua",
+  "pusat": [
+   138.555,
+   -2.753
+  ],
+  "batas": [
+   134.794,
+   -4.114,
+   141.001,
+   -0.63
+  ]
+ },
+ {
+  "id": "kepulauan_riau",
+  "kode": "21",
+  "nama": "Kepulauan Riau",
+  "pusat": [
+   108.228,
+   3.893
+  ],
+  "batas": [
+   103.328,
+   -0.684,
+   109.117,
+   4.23
+  ]
+ },
+ {
+  "id": "nusa_tenggara_barat",
+  "kode": "52",
+  "nama": "Nusa Tenggara Barat",
+  "pusat": [
+   117.276,
+   -8.604
+  ],
+  "batas": [
+   115.824,
+   -9.104,
+   119.184,
+   -8.08
+  ]
+ },
+ {
+  "id": "jambi",
+  "kode": "15",
+  "nama": "Jambi",
+  "pusat": [
+   102.529,
+   -1.773
+  ],
+  "batas": [
+   101.135,
+   -2.769,
+   104.491,
+   -0.732
+  ]
+ },
+ {
+  "id": "bali",
+  "kode": "51",
+  "nama": "Bali",
+  "pusat": [
+   115.187,
+   -8.437
+  ],
+  "batas": [
+   114.439,
+   -8.849,
+   115.71,
+   -8.062
+  ]
+ },
+ {
+  "id": "jawa_timur",
+  "kode": "35",
+  "nama": "Jawa Timur",
+  "pusat": [
+   112.787,
+   -7.771
+  ],
+  "batas": [
+   110.9,
+   -8.75,
+   115.902,
+   -5.737
+  ]
+ },
+ {
+  "id": "papua_barat_daya",
+  "kode": "92",
+  "nama": "Papua Barat Daya",
+  "pusat": [
+   131.987,
+   -1.303
+  ],
+  "batas": [
+   129.73,
+   -2.284,
+   133.486,
+   -0.006
+  ]
+ },
+ {
+  "id": "sumatera_utara",
+  "kode": "12",
+  "nama": "Sumatera Utara",
+  "pusat": [
+   99.27,
+   2.269
+  ],
+  "batas": [
+   97.059,
+   -0.546,
+   100.434,
+   4.29
+  ]
+ },
+ {
+  "id": "sulawesi_tenggara",
+  "kode": "74",
+  "nama": "Sulawesi Tenggara",
+  "pusat": [
+   121.832,
+   -3.823
+  ],
+  "batas": [
+   120.865,
+   -5.778,
+   123.996,
+   -2.773
+  ]
+ },
+ {
+  "id": "nusa_tenggara_timur",
+  "kode": "53",
+  "nama": "Nusa Tenggara Timur",
+  "pusat": [
+   120.606,
+   -8.535
+  ],
+  "batas": [
+   118.927,
+   -10.93,
+   125.181,
+   -8.063
+  ]
+ },
+ {
+  "id": "kalimantan_selatan",
+  "kode": "63",
+  "nama": "Kalimantan Selatan",
+  "pusat": [
+   115.515,
+   -2.768
+  ],
+  "batas": [
+   114.352,
+   -4.175,
+   116.555,
+   -1.313
+  ]
+ },
+ {
+  "id": "aceh",
+  "kode": "11",
+  "nama": "Aceh",
+  "pusat": [
+   97.149,
+   3.932
+  ],
+  "batas": [
+   95.194,
+   2.055,
+   98.287,
+   5.907
+  ]
+ },
+ {
+  "id": "kalimantan_tengah",
+  "kode": "62",
+  "nama": "Kalimantan Tengah",
+  "pusat": [
+   113.461,
+   -1.394
+  ],
+  "batas": [
+   110.733,
+   -3.539,
+   115.842,
+   0.732
+  ]
+ },
+ {
+  "id": "papua_pegunungan",
+  "kode": "91",
+  "nama": "Papua Pegunungan",
+  "pusat": [
+   139.468,
+   -4.156
+  ],
+  "batas": [
+   137.734,
+   -5.344,
+   141.001,
+   -2.937
+  ]
+ },
+ {
+  "id": "kepulauan_bangka_belitung",
+  "kode": "19",
+  "nama": "Kepulauan Bangka Belitung",
+  "pusat": [
+   106.023,
+   -2.267
+  ],
+  "batas": [
+   105.109,
+   -3.271,
+   108.294,
+   -1.502
+  ]
+ },
+ {
+  "id": "sumatera_selatan",
+  "kode": "16",
+  "nama": "Sumatera Selatan",
+  "pusat": [
+   104.37,
+   -3.318
+  ],
+  "batas": [
+   102.064,
+   -4.917,
+   106.097,
+   -1.629
+  ]
+ },
+ {
+  "id": "banten",
+  "kode": "36",
+  "nama": "Banten",
+  "pusat": [
+   106.112,
+   -6.415
+  ],
+  "batas": [
+   105.121,
+   -6.978,
+   106.78,
+   -5.891
+  ]
+ },
+ {
+  "id": "sulawesi_utara",
+  "kode": "71",
+  "nama": "Sulawesi Utara",
+  "pusat": [
+   124.643,
+   1.095
+  ],
+  "batas": [
+   123.121,
+   0.32,
+   126.911,
+   4.544
+  ]
+ },
+ {
+  "id": "kalimantan_utara",
+  "kode": "65",
+  "nama": "Kalimantan Utara",
+  "pusat": [
+   116.441,
+   2.701
+  ],
+  "batas": [
+   114.565,
+   1.118,
+   117.988,
+   4.392
+  ]
+ },
+ {
+  "id": "kalimantan_timur",
+  "kode": "64",
+  "nama": "Kalimantan Timur",
+  "pusat": [
+   116.172,
+   0.196
+  ],
+  "batas": [
+   113.842,
+   -2.409,
+   118.987,
+   2.565
+  ]
+ },
+ {
+  "id": "jawa_tengah",
+  "kode": "33",
+  "nama": "Jawa Tengah",
+  "pusat": [
+   109.886,
+   -7.322
+  ],
+  "batas": [
+   108.557,
+   -8.211,
+   111.691,
+   -6.404
+  ]
+ },
+ {
+  "id": "maluku_utara",
+  "kode": "82",
+  "nama": "Maluku Utara",
+  "pusat": [
+   128.022,
+   0.604
+  ],
+  "batas": [
+   124.337,
+   -2.441,
+   128.869,
+   2.645
+  ]
+ },
+ {
+  "id": "kalimantan_barat",
+  "kode": "61",
+  "nama": "Kalimantan Barat",
+  "pusat": [
+   111.091,
+   -0.478
+  ],
+  "batas": [
+   108.799,
+   -3.029,
+   114.206,
+   2.065
+  ]
+ },
+ {
+  "id": "jawa_barat",
+  "kode": "32",
+  "nama": "Jawa Barat",
+  "pusat": [
+   107.634,
+   -6.882
+  ],
+  "batas": [
+   106.371,
+   -7.818,
+   108.831,
+   -5.921
+  ]
+ }
+]

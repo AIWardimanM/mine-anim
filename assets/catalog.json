@@ -1,0 +1,518 @@
+{
+ "excavator": {
+  "fungsi": "ASSETS.excavator",
+  "satuan": "meter",
+  "depan": "+X",
+  "grup": "A",
+  "status": "tersedia"
+ },
+ "dump_truck": {
+  "fungsi": "ASSETS.dump_truck",
+  "satuan": "meter",
+  "depan": "+X",
+  "grup": "B",
+  "status": "tersedia"
+ },
+ "dozer": {
+  "fungsi": "ASSETS.dozer",
+  "satuan": "meter",
+  "depan": "+X",
+  "grup": "A",
+  "status": "tersedia"
+ },
+ "compactor": {
+  "fungsi": "ASSETS.compactor",
+  "satuan": "meter",
+  "depan": "+X",
+  "grup": "A",
+  "status": "tersedia"
+ },
+ "light_vehicle": {
+  "fungsi": "ASSETS.light_vehicle",
+  "satuan": "meter",
+  "depan": "+X",
+  "grup": "B",
+  "status": "tersedia"
+ },
+ "culvert": {
+  "fungsi": "ASSETS.culvert",
+  "satuan": "meter",
+  "depan": "+X",
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "coal_pile": {
+  "fungsi": "ASSETS.coal_pile",
+  "satuan": "meter",
+  "depan": "+X",
+  "grup": "E",
+  "status": "tersedia"
+ },
+ "soil_pile": {
+  "fungsi": "ASSETS.soil_pile",
+  "satuan": "meter",
+  "depan": "+X",
+  "grup": "E",
+  "status": "tersedia"
+ },
+ "tree": {
+  "fungsi": "ASSETS.tree",
+  "satuan": "meter",
+  "depan": "+X",
+  "grup": "vegetasi",
+  "status": "tersedia"
+ },
+ "small_excavator": {
+  "grup": "A",
+  "status": "dummy"
+ },
+ "grader": {
+  "grup": "A",
+  "status": "dummy"
+ },
+ "adt": {
+  "grup": "B",
+  "status": "dummy"
+ },
+ "water_truck": {
+  "grup": "B",
+  "status": "dummy"
+ },
+ "fuel_truck": {
+  "grup": "B",
+  "status": "dummy"
+ },
+ "pompa": {
+  "grup": "C",
+  "status": "dummy"
+ },
+ "booster": {
+  "grup": "C",
+  "status": "dummy"
+ },
+ "genset": {
+  "grup": "C",
+  "status": "dummy"
+ },
+ "tower_lamp": {
+  "grup": "C",
+  "status": "dummy"
+ },
+ "total_station": {
+  "grup": "D",
+  "status": "dummy"
+ },
+ "aps": {
+  "grup": "D",
+  "status": "dummy"
+ },
+ "prisma": {
+  "grup": "D",
+  "status": "dummy"
+ },
+ "gps_handheld": {
+  "grup": "D",
+  "status": "dummy"
+ },
+ "gnss_rtk": {
+  "grup": "D",
+  "status": "dummy"
+ },
+ "drone_uav": {
+  "grup": "D",
+  "status": "dummy"
+ },
+ "pekerja": {
+  "grup": "H",
+  "status": "tersedia"
+ },
+ "excavator_pc200": {
+  "grup": "A",
+  "dasar": "excavator",
+  "merek": "Komatsu",
+  "model": "PC200",
+  "skala": 1,
+  "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc200_v01.glb",
+  "status": "kasar"
+ },
+ "excavator_pc400": {
+  "grup": "A",
+  "dasar": "excavator",
+  "merek": "Komatsu",
+  "model": "PC400",
+  "skala": 1.2,
+  "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc400_v01.glb",
+  "status": "kasar"
+ },
+ "excavator_pc1250": {
+  "grup": "A",
+  "dasar": "excavator",
+  "merek": "Komatsu",
+  "model": "PC1250",
+  "skala": 1.7,
+  "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc1250_v01.glb",
+  "status": "kasar"
+ },
+ "excavator_pc2000": {
+  "grup": "A",
+  "dasar": "excavator",
+  "merek": "Komatsu",
+  "model": "PC2000",
+  "skala": 2.1,
+  "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc2000_v01.glb",
+  "status": "kasar"
+ },
+ "dozer_d65": {
+  "grup": "A",
+  "dasar": "dozer",
+  "merek": "Komatsu",
+  "model": "D65",
+  "skala": 0.9,
+  "file": "assets/models/A_alat_gali_dorong/A_dozer_komatsu-d65_v01.glb",
+  "status": "kasar"
+ },
+ "dozer_d85": {
+  "grup": "A",
+  "dasar": "dozer",
+  "merek": "Komatsu",
+  "model": "D85",
+  "skala": 1,
+  "file": "assets/models/A_alat_gali_dorong/A_dozer_komatsu-d85_v01.glb",
+  "status": "kasar"
+ },
+ "dozer_d155": {
+  "grup": "A",
+  "dasar": "dozer",
+  "merek": "Komatsu",
+  "model": "D155",
+  "skala": 1.2,
+  "file": "assets/models/A_alat_gali_dorong/A_dozer_komatsu-d155_v01.glb",
+  "status": "kasar"
+ },
+ "dozer_d375": {
+  "grup": "A",
+  "dasar": "dozer",
+  "merek": "Komatsu",
+  "model": "D375",
+  "skala": 1.5,
+  "file": "assets/models/A_alat_gali_dorong/A_dozer_komatsu-d375_v01.glb",
+  "status": "kasar"
+ },
+ "dump_truck_hd785": {
+  "grup": "B",
+  "dasar": "dump_truck",
+  "merek": "Komatsu",
+  "model": "HD785",
+  "skala": 1.2,
+  "file": "assets/models/B_angkut_kendaraan/B_dump_truck_komatsu-hd785_v01.glb",
+  "status": "kasar"
+ },
+ "overburden": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "top_soil": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "sub_soil": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "spoil": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "paf": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "naf": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "lumpur": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "clay": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "kayu": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "batubara_rom": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "fine_coal": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "reject_coal": {
+  "grup": "E",
+  "status": "dummy"
+ },
+ "pit": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "ipd": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "opd": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "dob": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "sob": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "disposal": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "stockpile": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "rom": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "cpp": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "crusher": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "settling_pond": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "sump": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "open_channel": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "gorong_gorong": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "spillway": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "bundwall": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "safety_berm": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "jalan_hauling": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "loading_point": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "dumping_point": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "truck_scale": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "nursery": {
+  "grup": "F",
+  "status": "dummy"
+ },
+ "pohon_hutan": {
+  "grup": "vegetasi",
+  "status": "dummy"
+ },
+ "semak": {
+  "grup": "vegetasi",
+  "status": "dummy"
+ },
+ "rumput_cover_crop": {
+  "grup": "vegetasi",
+  "status": "dummy"
+ },
+ "bibit_nursery": {
+  "grup": "vegetasi",
+  "status": "dummy"
+ },
+ "air_sump": {
+  "grup": "E",
+  "status": "tersedia"
+ },
+ "air_genangan": {
+  "grup": "E",
+  "status": "tersedia"
+ },
+ "air_keruh": {
+  "grup": "E",
+  "status": "tersedia"
+ },
+ "air_slurry": {
+  "grup": "E",
+  "status": "tersedia"
+ },
+ "lumpur_sump": {
+  "grup": "E",
+  "status": "tersedia"
+ },
+ "jalan_dua_arah": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "jalan_satu_arah": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "jalan_undulasi": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "jalan_bergelombang": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "jalan_berlubang": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "jalan_rutting": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "jalan_berlumpur": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "jalan_tanjakan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "jalan_tikungan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "jalan_persimpangan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_berhenti": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_beri_jalan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_batas_kecepatan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_dilarang_mendahului": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_klakson": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_wajib_apd": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_hati_hati": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_tikungan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_tanjakan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_turunan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_persimpangan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_perbaikan_jalan": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_gorong_gorong": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_batas_banjir": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "rambu_area_blasting": {
+  "grup": "F",
+  "status": "tersedia"
+ },
+ "gambut": {
+  "grup": "E",
+  "status": "tersedia"
+ },
+ "meranti": {
+  "grup": "vegetasi",
+  "status": "tersedia"
+ },
+ "kapur": {
+  "grup": "vegetasi",
+  "status": "tersedia"
+ },
+ "ulin": {
+  "grup": "vegetasi",
+  "status": "tersedia"
+ },
+ "tarap": {
+  "grup": "vegetasi",
+  "status": "tersedia"
+ },
+ "mahang": {
+  "grup": "vegetasi",
+  "status": "tersedia"
+ },
+ "nipah": {
+  "grup": "vegetasi",
+  "status": "tersedia"
+ },
+ "bakau": {
+  "grup": "vegetasi",
+  "status": "tersedia"
+ },
+ "pedada": {
+  "grup": "vegetasi",
+  "status": "tersedia"
+ }
+}
