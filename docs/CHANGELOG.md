@@ -13,3 +13,7 @@
 - 2026-12-29: tools/impor_model.py untuk unduhan Sketchfab.
 - 2026-12-29: model mutu HD/LD dan pilihan auto.
 - 2026-12-29: gambut, 8 jenis vegetasi, pohon tumbang saat land clearing.
+- 2026-12-29: aset default alat dari daftar peralatan, LV Hilux dan Triton.
+- 2026-12-29: 6 karakter PT MIP (HD/LD), sendi lengkap, 7 gerakan.
+- 2026-12-29: karakter memakai skinning, sendi tambahan, kurva gerak halus.
+- 2026-12-29: detail wajah (mata berkedip, hidung, bibir, telinga, rambut) dan lekuk badan.

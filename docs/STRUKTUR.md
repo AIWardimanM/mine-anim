@@ -18,31 +18,53 @@ mine-anim/
     models/
       A_alat_gali_dorong/
         A_compactor_dummy_v00.glb
+        A_dozer_caterpillar-d8r_dummy_v00.glb
         A_dozer_dummy_v00.glb
         A_dozer_komatsu-d155_dummy_v00.glb
         A_dozer_komatsu-d375_dummy_v00.glb
         A_dozer_komatsu-d65_dummy_v00.glb
         A_dozer_komatsu-d85_dummy_v00.glb
         A_excavator_dummy_v00.glb
+        A_excavator_hitachi-ex1200-6_dummy_v00.glb
+        A_excavator_hitachi-ex1900-6_dummy_v00.glb
+        A_excavator_hitachi-zx470lc-5g_dummy_v00.glb
         A_excavator_komatsu-pc1250_dummy_v00.glb
         A_excavator_komatsu-pc2000_dummy_v00.glb
         A_excavator_komatsu-pc200_dummy_v00.glb
+        A_excavator_komatsu-pc200la_dummy_v00.glb
         A_excavator_komatsu-pc400_dummy_v00.glb
+        A_excavator_komatsu-pc400lcse-8_dummy_v00.glb
         A_grader_dummy_v00.glb
+        A_grader_komatsu-gd705a-4_dummy_v00.glb
+        A_grader_komatsu-gd825-2_dummy_v00.glb
+        A_grader_komatsu-gd955-7r_dummy_v00.glb
         A_small_excavator_dummy_v00.glb
         README.md
       B_angkut_kendaraan/
         B_adt_dummy_v00.glb
+        B_dump_truck_caterpillar-777d_dummy_v00.glb
         B_dump_truck_dummy_v00.glb
         B_dump_truck_komatsu-hd785_dummy_v00.glb
+        B_dump_truck_scania-p410_dummy_v00.glb
+        B_dump_truck_scania-p420_dummy_v00.glb
+        B_dump_truck_volvo-fm440_dummy_v00.glb
+        B_dump_truck_volvo-fmx400_dummy_v00.glb
         B_fuel_truck_dummy_v00.glb
         B_light_vehicle_dummy_v00.glb
+        B_light_vehicle_isuzu-elf-minibus_dummy_v00.glb
+        B_light_vehicle_mitsubishi-triton_dummy_v00.glb
+        B_light_vehicle_toyota-hilux_dummy_v00.glb
         B_water_truck_dummy_v00.glb
         README.md
       C_alat_pendukung/
         C_booster_dummy_v00.glb
         C_genset_dummy_v00.glb
+        C_pompa_belum-dipastikan-dnd200-5hx_dummy_v00.glb
         C_pompa_dummy_v00.glb
+        C_pompa_godwin-hl260m_dummy_v00.glb
+        C_pompa_ksb-lsa-6k8_dummy_v00.glb
+        C_pompa_multiflo-mf-420exhv_dummy_v00.glb
+        C_pompa_sykes-hh150ss_dummy_v00.glb
         C_tower_lamp_dummy_v00.glb
         README.md
       D_alat_survei/
@@ -54,12 +76,18 @@ mine-anim/
         D_total_station_dummy_v00.glb
         README.md
       E_material/
+        E_air_genangan_dummy_v00.glb
+        E_air_keruh_dummy_v00.glb
+        E_air_slurry_dummy_v00.glb
+        E_air_sump_dummy_v00.glb
         E_batubara_rom_dummy_v00.glb
         E_clay_dummy_v00.glb
         E_coal_pile_dummy_v00.glb
         E_fine_coal_dummy_v00.glb
+        E_gambut_dummy_v00.glb
         E_kayu_dummy_v00.glb
         E_lumpur_dummy_v00.glb
+        E_lumpur_sump_dummy_v00.glb
         E_naf_dummy_v00.glb
         E_overburden_dummy_v00.glb
         E_paf_dummy_v00.glb
@@ -79,12 +107,37 @@ mine-anim/
         F_dumping_point_dummy_v00.glb
         F_gorong_gorong_dummy_v00.glb
         F_ipd_dummy_v00.glb
+        F_jalan_bergelombang_dummy_v00.glb
+        F_jalan_berlubang_dummy_v00.glb
+        F_jalan_berlumpur_dummy_v00.glb
+        F_jalan_dua_arah_dummy_v00.glb
         F_jalan_hauling_dummy_v00.glb
+        F_jalan_persimpangan_dummy_v00.glb
+        F_jalan_rutting_dummy_v00.glb
+        F_jalan_satu_arah_dummy_v00.glb
+        F_jalan_tanjakan_dummy_v00.glb
+        F_jalan_tikungan_dummy_v00.glb
+        F_jalan_undulasi_dummy_v00.glb
         F_loading_point_dummy_v00.glb
         F_nursery_dummy_v00.glb
         F_opd_dummy_v00.glb
         F_open_channel_dummy_v00.glb
         F_pit_dummy_v00.glb
+        F_rambu_area_blasting_dummy_v00.glb
+        F_rambu_batas_banjir_dummy_v00.glb
+        F_rambu_batas_kecepatan_dummy_v00.glb
+        F_rambu_berhenti_dummy_v00.glb
+        F_rambu_beri_jalan_dummy_v00.glb
+        F_rambu_dilarang_mendahului_dummy_v00.glb
+        F_rambu_gorong_gorong_dummy_v00.glb
+        F_rambu_hati_hati_dummy_v00.glb
+        F_rambu_klakson_dummy_v00.glb
+        F_rambu_perbaikan_jalan_dummy_v00.glb
+        F_rambu_persimpangan_dummy_v00.glb
+        F_rambu_tanjakan_dummy_v00.glb
+        F_rambu_tikungan_dummy_v00.glb
+        F_rambu_turunan_dummy_v00.glb
+        F_rambu_wajib_apd_dummy_v00.glb
         F_rom_dummy_v00.glb
         F_safety_berm_dummy_v00.glb
         F_settling_pond_dummy_v00.glb
@@ -98,6 +151,20 @@ mine-anim/
         _template/
           seragam.json
         mip/
+          logo/
+            README.md
+          H_pekerja_mip_pria-baju-dimasukkan_v01_hd.glb
+          H_pekerja_mip_pria-baju-dimasukkan_v01_ld.glb
+          H_pekerja_mip_pria-lengan-gulung_v01_hd.glb
+          H_pekerja_mip_pria-lengan-gulung_v01_ld.glb
+          H_pekerja_mip_pria-standar_v01_hd.glb
+          H_pekerja_mip_pria-standar_v01_ld.glb
+          H_pekerja_mip_wanita-baju-keluar_v01_hd.glb
+          H_pekerja_mip_wanita-baju-keluar_v01_ld.glb
+          H_pekerja_mip_wanita-jilbab_v01_hd.glb
+          H_pekerja_mip_wanita-jilbab_v01_ld.glb
+          H_pekerja_mip_wanita_v01_hd.glb
+          H_pekerja_mip_wanita_v01_ld.glb
           seragam.json
         mkp/
           seragam.json
@@ -107,11 +174,19 @@ mine-anim/
         README.md
       vegetasi/
         README.md
+        V_bakau_dummy_v00.glb
         V_bibit_nursery_dummy_v00.glb
+        V_kapur_dummy_v00.glb
+        V_mahang_dummy_v00.glb
+        V_meranti_dummy_v00.glb
+        V_nipah_dummy_v00.glb
+        V_pedada_dummy_v00.glb
         V_pohon_hutan_dummy_v00.glb
         V_rumput_cover_crop_dummy_v00.glb
         V_semak_dummy_v00.glb
+        V_tarap_dummy_v00.glb
         V_tree_dummy_v00.glb
+        V_ulin_dummy_v00.glb
       README.md
     peta/
       indonesia/
@@ -126,7 +201,9 @@ mine-anim/
     catalog.json
   docs/
     CHANGELOG.md
+    DAFTAR_ALAT.md
     DATA.md
+    KARAKTER.md
     PAKAI_AI_LAIN.md
     PANDUAN_ASET.md
     PENAMAAN.md
@@ -134,10 +211,12 @@ mine-anim/
     STRUKTUR.md
   engine/
     adegan.js
+    alat.js
     assets.js
     dummy.js
     dummy_area.js
     jalan.js
+    karakter.js
     material.js
     pemuat.js
     template.html
@@ -187,6 +266,7 @@ mine-anim/
       SKILL.md
   tools/
     buat_dummy.py
+    buat_karakter.js
     buat_peta.py
     build.py
     cek.py
@@ -197,11 +277,13 @@ mine-anim/
     kompres_tiff.py
     model.py
     muat.py
+    pasang_logo.py
     pasang_skill.py
     preview_adegan.py
     preview_aset.py
     preview_clearing.py
     preview_jalan.py
+    preview_karakter.py
     rangkum.py
     struktur.py
   .gitignore

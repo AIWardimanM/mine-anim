@@ -27,6 +27,8 @@ const ASSETS={
 // kunci: "node.rx|ry|rz" (derajat) atau "node.py" (meter, relatif). "roda*" = semua node berawalan roda
 function gerak(obj,m,detik){if(!m)return;const k=(detik%m.durasi)/m.durasi;
  for(const[key,kf]of Object.entries(m.tracks)){const[n,p]=key.split('.');let i=0;while(i<kf.length-2&&k>kf[i+1][0])i++;
-  const[a,va]=kf[i],[b,vb]=kf[i+1],v=va+(vb-va)*Math.min(1,Math.max(0,(k-a)/(b-a||1)));
+  const[a,va]=kf[i],[b,vb]=kf[i+1],u=Math.min(1,Math.max(0,(k-a)/(b-a||1)));let v=va+(vb-va)*u;
+  if(m.halus&&!n.startsWith('kelopak')){const L=kf.length-1,h=b-a,miring=j=>{const p0=j>0?kf[j-1]:[kf[L-1][0]-1,kf[L-1][1]],p1=j<L?kf[j+1]:[1+kf[1][0],kf[1][1]];return(p1[1]-p0[1])/(p1[0]-p0[0])},u2=u*u,u3=u2*u;
+   v=(2*u3-3*u2+1)*va+(u3-2*u2+u)*h*miring(i)+(3*u2-2*u3)*vb+(u3-u2)*h*miring(i+1)}
   obj.traverse(o=>{if(n.endsWith('*')?!o.name.startsWith(n.slice(0,-1)):o.name!==n)return;
    if(p==='py'){o.userData.y??=o.position.y;o.position.y=o.userData.y+v}else{const a=p[1],q='r'+a;o.userData[q]??=o.rotation[a];o.rotation[a]=o.userData[q]+v*Math.PI/180}})}}
