@@ -29,5 +29,5 @@ cat=data['catalog']; pakai={u['asset'] for u in S['units']}; pakai|={cat.get(a,{
 mutu=sys.argv[2] if len(sys.argv)>2 else S.get('mutu','ld')
 if mutu not in ('ld','hd','auto'): sys.exit('mutu: ld, hd, atau auto')
 data['models']=tanam(cat,pakai,mutu)
-html=(root/'engine/template.html').read_text(encoding='utf-8').replace('/*ASSETS*/','\n'.join((root/'engine'/n).read_text(encoding='utf-8') for n in ('assets.js','vegetasi.js','dummy.js','dummy_area.js','material.js','jalan.js','pemuat.js'))).replace('/*DATA*/null',json.dumps(data).replace('</','<\\/'))
+html=(root/'engine/template.html').read_text(encoding='utf-8').replace('/*ASSETS*/','\n'.join((root/'engine'/n).read_text(encoding='utf-8') for n in ('assets.js','vegetasi.js','dummy.js','dummy_area.js','material.js','jalan.js','alat.js','karakter.js','pemuat.js'))).replace('/*DATA*/null',json.dumps(data).replace('</','<\\/'))
 (root/'dist').mkdir(exist_ok=True); out=root/'dist'/f'{p.name}.html'; out.write_text(html,encoding='utf-8'); print(out,f'mutu={mutu}',f'{out.stat().st_size/1e6:.1f} MB')

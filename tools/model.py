@@ -8,7 +8,7 @@ def cari(cat,mutu='ld'):
     for f in sorted(files,key=lambda f:int(pecah(f.stem)[2])):
         x=pecah(f.stem); n,q=x[1],x[3] or ''
         w=re.match(r'H_pekerja_([a-z0-9]+)_[a-z0-9-]+_v\d+$',n)
-        if w: ada.setdefault(f'pekerja|{w[1]}',{})[q]=f; continue
+        if w and not any(n.rsplit('_v',1)[0]==v.get('file','').split('/')[-1].rsplit('_v',1)[0] for v in cat.values()): ada.setdefault(f'pekerja|{w[1]}',{})[q]=f; continue
         for i,v in cat.items():
             if 'file' in v: pola=re.escape(re.sub(r'_v\d+\.glb$','',v['file'].split('/')[-1]))
             else: pola=('V' if v['grup']=='vegetasi' else v['grup'])+f'_{i}_[a-z0-9-]+'

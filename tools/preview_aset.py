@@ -3,7 +3,7 @@ import pathlib,json
 from muat import gabung,baca
 from model import tanam
 r=pathlib.Path(__file__).resolve().parent.parent
-js='\n'.join((r/'engine'/f).read_text(encoding='utf-8') for f in ('assets.js','vegetasi.js','dummy.js','dummy_area.js','material.js','jalan.js','pemuat.js'))
+js='\n'.join((r/'engine'/f).read_text(encoding='utf-8') for f in ('assets.js','vegetasi.js','dummy.js','dummy_area.js','material.js','jalan.js','alat.js','karakter.js','pemuat.js'))
 html='''<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <body style="margin:0;background:#dde;font:16px sans-serif"><select id="s" style="margin:8px;font-size:18px;max-width:95%"></select><div id="v"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script><script>/*A*/</script><script>
