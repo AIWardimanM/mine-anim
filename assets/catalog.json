@@ -131,7 +131,11 @@
   "dasar": "excavator",
   "merek": "Komatsu",
   "model": "PC200",
-  "skala": 1,
+  "tipe": "PC200",
+  "skala": 1.0,
+  "fungsi": [
+   "Penunjang"
+  ],
   "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc200_v01.glb",
   "status": "kasar"
  },
@@ -140,7 +144,11 @@
   "dasar": "excavator",
   "merek": "Komatsu",
   "model": "PC400",
+  "tipe": "PC400",
   "skala": 1.2,
+  "fungsi": [
+   "Gali-muat OB"
+  ],
   "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc400_v01.glb",
   "status": "kasar"
  },
@@ -149,7 +157,12 @@
   "dasar": "excavator",
   "merek": "Komatsu",
   "model": "PC1250",
+  "tipe": "PC1250SP-8",
   "skala": 1.7,
+  "fungsi": [
+   "Gali-muat OB",
+   "Muat OB"
+  ],
   "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc1250_v01.glb",
   "status": "kasar"
  },
@@ -158,7 +171,12 @@
   "dasar": "excavator",
   "merek": "Komatsu",
   "model": "PC2000",
+  "tipe": "PC2000-8",
   "skala": 2.1,
+  "fungsi": [
+   "Gali-muat OB",
+   "Muat OB"
+  ],
   "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc2000_v01.glb",
   "status": "kasar"
  },
@@ -167,7 +185,11 @@
   "dasar": "dozer",
   "merek": "Komatsu",
   "model": "D65",
+  "tipe": "D65P-12",
   "skala": 0.9,
+  "fungsi": [
+   "Penunjang"
+  ],
   "file": "assets/models/A_alat_gali_dorong/A_dozer_komatsu-d65_v01.glb",
   "status": "kasar"
  },
@@ -176,7 +198,11 @@
   "dasar": "dozer",
   "merek": "Komatsu",
   "model": "D85",
-  "skala": 1,
+  "tipe": "D85E-SS-2",
+  "skala": 1.0,
+  "fungsi": [
+   "Penunjang"
+  ],
   "file": "assets/models/A_alat_gali_dorong/A_dozer_komatsu-d85_v01.glb",
   "status": "kasar"
  },
@@ -185,7 +211,12 @@
   "dasar": "dozer",
   "merek": "Komatsu",
   "model": "D155",
+  "tipe": "D155A-6",
   "skala": 1.2,
+  "fungsi": [
+   "Pembongkaran batuan",
+   "Penunjang"
+  ],
   "file": "assets/models/A_alat_gali_dorong/A_dozer_komatsu-d155_v01.glb",
   "status": "kasar"
  },
@@ -194,7 +225,13 @@
   "dasar": "dozer",
   "merek": "Komatsu",
   "model": "D375",
+  "tipe": "D375A-6R",
   "skala": 1.5,
+  "fungsi": [
+   "Pembongkaran batuan",
+   "Pembongkaran komoditas",
+   "Penunjang"
+  ],
   "file": "assets/models/A_alat_gali_dorong/A_dozer_komatsu-d375_v01.glb",
   "status": "kasar"
  },
@@ -203,7 +240,11 @@
   "dasar": "dump_truck",
   "merek": "Komatsu",
   "model": "HD785",
+  "tipe": "HD785-7",
   "skala": 1.2,
+  "fungsi": [
+   "Angkut OB"
+  ],
   "file": "assets/models/B_angkut_kendaraan/B_dump_truck_komatsu-hd785_v01.glb",
   "status": "kasar"
  },
@@ -513,6 +554,346 @@
  },
  "pedada": {
   "grup": "vegetasi",
+  "status": "tersedia"
+ },
+ "excavator_ex1900": {
+  "grup": "A",
+  "dasar": "excavator",
+  "merek": "Hitachi",
+  "model": "EX1900-6",
+  "tipe": "EX1900-6",
+  "skala": 2.1,
+  "fungsi": [
+   "Gali-muat OB",
+   "Muat OB"
+  ],
+  "file": "assets/models/A_alat_gali_dorong/A_excavator_hitachi-ex1900-6_v01.glb",
+  "status": "kasar"
+ },
+ "excavator_ex1200": {
+  "grup": "A",
+  "dasar": "excavator",
+  "merek": "Hitachi",
+  "model": "EX1200-6",
+  "tipe": "EX1200-6",
+  "skala": 1.7,
+  "fungsi": [
+   "Gali-muat OB",
+   "Muat OB"
+  ],
+  "file": "assets/models/A_alat_gali_dorong/A_excavator_hitachi-ex1200-6_v01.glb",
+  "status": "kasar"
+ },
+ "excavator_pc400lcse": {
+  "grup": "A",
+  "dasar": "excavator",
+  "merek": "Komatsu",
+  "model": "PC400LCSE-8",
+  "tipe": "PC400LCSE-8",
+  "skala": 1.2,
+  "fungsi": [
+   "Gali-muat komoditas",
+   "Muat OB"
+  ],
+  "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc400lcse-8_v01.glb",
+  "status": "kasar"
+ },
+ "excavator_zx470lc": {
+  "grup": "A",
+  "dasar": "excavator",
+  "merek": "Hitachi",
+  "model": "ZX470LC-5G",
+  "tipe": "ZX470LC-5G",
+  "skala": 1.25,
+  "fungsi": [
+   "Gali-muat komoditas"
+  ],
+  "file": "assets/models/A_alat_gali_dorong/A_excavator_hitachi-zx470lc-5g_v01.glb",
+  "status": "kasar"
+ },
+ "excavator_pc200la": {
+  "grup": "A",
+  "dasar": "excavator",
+  "merek": "Komatsu",
+  "model": "PC200LA",
+  "tipe": "PC200LA",
+  "skala": 1.0,
+  "fungsi": [
+   "Penunjang"
+  ],
+  "file": "assets/models/A_alat_gali_dorong/A_excavator_komatsu-pc200la_v01.glb",
+  "status": "kasar"
+ },
+ "dozer_d8r": {
+  "grup": "A",
+  "dasar": "dozer",
+  "merek": "Caterpillar",
+  "model": "D8R",
+  "tipe": "D8R",
+  "skala": 1.15,
+  "fungsi": [
+   "Pembongkaran batuan"
+  ],
+  "file": "assets/models/A_alat_gali_dorong/A_dozer_caterpillar-d8r_v01.glb",
+  "status": "kasar"
+ },
+ "grader_gd955": {
+  "grup": "A",
+  "dasar": "grader",
+  "merek": "Komatsu",
+  "model": "GD955-7R",
+  "tipe": "GD955-7R",
+  "skala": 1.4,
+  "fungsi": [
+   "Penunjang"
+  ],
+  "file": "assets/models/A_alat_gali_dorong/A_grader_komatsu-gd955-7r_v01.glb",
+  "status": "kasar"
+ },
+ "grader_gd825": {
+  "grup": "A",
+  "dasar": "grader",
+  "merek": "Komatsu",
+  "model": "GD825-2",
+  "tipe": "GD825-2",
+  "skala": 1.2,
+  "fungsi": [
+   "Penunjang"
+  ],
+  "file": "assets/models/A_alat_gali_dorong/A_grader_komatsu-gd825-2_v01.glb",
+  "status": "kasar"
+ },
+ "grader_gd705": {
+  "grup": "A",
+  "dasar": "grader",
+  "merek": "Komatsu",
+  "model": "GD705A-4",
+  "tipe": "GD705A-4",
+  "skala": 1.1,
+  "fungsi": [
+   "Penunjang"
+  ],
+  "file": "assets/models/A_alat_gali_dorong/A_grader_komatsu-gd705a-4_v01.glb",
+  "status": "kasar"
+ },
+ "dump_truck_ohd777d": {
+  "grup": "B",
+  "dasar": "dump_truck",
+  "merek": "Caterpillar",
+  "model": "777D",
+  "tipe": "777D",
+  "skala": 1.2,
+  "fungsi": [
+   "Angkut OB"
+  ],
+  "file": "assets/models/B_angkut_kendaraan/B_dump_truck_caterpillar-777d_v01.glb",
+  "status": "kasar"
+ },
+ "dump_truck_fmx400": {
+  "grup": "B",
+  "dasar": "dump_truck",
+  "merek": "Volvo",
+  "model": "FMX400",
+  "tipe": "FMX400",
+  "skala": 0.85,
+  "fungsi": [
+   "Angkut OB"
+  ],
+  "file": "assets/models/B_angkut_kendaraan/B_dump_truck_volvo-fmx400_v01.glb",
+  "status": "kasar"
+ },
+ "truk_fm440": {
+  "grup": "B",
+  "dasar": "dump_truck",
+  "merek": "Volvo",
+  "model": "FM440",
+  "tipe": "FM440",
+  "skala": 1.0,
+  "fungsi": [
+   "Angkut komoditas"
+  ],
+  "file": "assets/models/B_angkut_kendaraan/B_dump_truck_volvo-fm440_v01.glb",
+  "status": "kasar",
+  "bentuk": "truk_batubara"
+ },
+ "truk_p410": {
+  "grup": "B",
+  "dasar": "dump_truck",
+  "merek": "Scania",
+  "model": "P410",
+  "tipe": "P410",
+  "skala": 1.0,
+  "fungsi": [
+   "Angkut komoditas"
+  ],
+  "file": "assets/models/B_angkut_kendaraan/B_dump_truck_scania-p410_v01.glb",
+  "status": "kasar",
+  "bentuk": "truk_batubara"
+ },
+ "truk_p420": {
+  "grup": "B",
+  "dasar": "dump_truck",
+  "merek": "Scania",
+  "model": "P420",
+  "tipe": "P420",
+  "skala": 1.0,
+  "fungsi": [
+   "Angkut komoditas"
+  ],
+  "file": "assets/models/B_angkut_kendaraan/B_dump_truck_scania-p420_v01.glb",
+  "status": "kasar",
+  "bentuk": "truk_batubara"
+ },
+ "pompa_mf420": {
+  "grup": "C",
+  "dasar": "pompa",
+  "merek": "Multiflo",
+  "model": "MF-420EXHV",
+  "tipe": "MF-420EXHV",
+  "skala": 1.3,
+  "fungsi": [
+   "Penunjang"
+  ],
+  "file": "assets/models/C_alat_pendukung/C_pompa_multiflo-mf-420exhv_v01.glb",
+  "status": "kasar"
+ },
+ "pompa_lsa6k8": {
+  "grup": "C",
+  "dasar": "pompa",
+  "merek": "KSB",
+  "model": "LSA-6K8",
+  "tipe": "LSA-6K8",
+  "skala": 1.0,
+  "fungsi": [
+   "Penunjang"
+  ],
+  "file": "assets/models/C_alat_pendukung/C_pompa_ksb-lsa-6k8_v01.glb",
+  "status": "kasar"
+ },
+ "pompa_dnd200": {
+  "grup": "C",
+  "dasar": "pompa",
+  "merek": "belum-dipastikan",
+  "model": "DND200-5HX",
+  "tipe": "DND200-5HX",
+  "skala": 1.0,
+  "fungsi": [
+   "Penunjang"
+  ],
+  "file": "assets/models/C_alat_pendukung/C_pompa_belum-dipastikan-dnd200-5hx_v01.glb",
+  "status": "kasar"
+ },
+ "pompa_hl260m": {
+  "grup": "C",
+  "dasar": "pompa",
+  "merek": "Godwin",
+  "model": "HL260M",
+  "tipe": "HL260M",
+  "skala": 1.1,
+  "fungsi": [
+   "Penunjang"
+  ],
+  "file": "assets/models/C_alat_pendukung/C_pompa_godwin-hl260m_v01.glb",
+  "status": "kasar"
+ },
+ "pompa_hh150": {
+  "grup": "C",
+  "dasar": "pompa",
+  "merek": "Sykes",
+  "model": "HH150SS",
+  "tipe": "HH150SS",
+  "skala": 1.0,
+  "fungsi": [
+   "Penunjang"
+  ],
+  "file": "assets/models/C_alat_pendukung/C_pompa_sykes-hh150ss_v01.glb",
+  "status": "kasar"
+ },
+ "minibus_elf": {
+  "grup": "B",
+  "dasar": "light_vehicle",
+  "merek": "Isuzu",
+  "model": "Elf Minibus",
+  "tipe": "Elf Minibus",
+  "skala": 1.0,
+  "fungsi": [
+   "Transportasi"
+  ],
+  "file": "assets/models/B_angkut_kendaraan/B_light_vehicle_isuzu-elf-minibus_v01.glb",
+  "status": "kasar"
+ },
+ "lv_hilux": {
+  "grup": "B",
+  "dasar": "light_vehicle",
+  "merek": "Toyota",
+  "model": "Hilux",
+  "tipe": "Hilux",
+  "skala": 1.0,
+  "fungsi": [
+   "Transportasi"
+  ],
+  "file": "assets/models/B_angkut_kendaraan/B_light_vehicle_toyota-hilux_v01.glb",
+  "status": "kasar"
+ },
+ "lv_triton": {
+  "grup": "B",
+  "dasar": "light_vehicle",
+  "merek": "Mitsubishi",
+  "model": "Triton",
+  "tipe": "Triton",
+  "skala": 1.0,
+  "fungsi": [
+   "Transportasi"
+  ],
+  "file": "assets/models/B_angkut_kendaraan/B_light_vehicle_mitsubishi-triton_v01.glb",
+  "status": "kasar"
+ },
+ "pekerja_mip_pria_standar": {
+  "grup": "H",
+  "dasar": "pekerja",
+  "perusahaan": "mip",
+  "skala": 1,
+  "file": "assets/models/H_pengawas/mip/H_pekerja_mip_pria-standar_v01.glb",
+  "status": "tersedia"
+ },
+ "pekerja_mip_wanita": {
+  "grup": "H",
+  "dasar": "pekerja",
+  "perusahaan": "mip",
+  "skala": 1,
+  "file": "assets/models/H_pengawas/mip/H_pekerja_mip_wanita_v01.glb",
+  "status": "tersedia"
+ },
+ "pekerja_mip_wanita_jilbab": {
+  "grup": "H",
+  "dasar": "pekerja",
+  "perusahaan": "mip",
+  "skala": 1,
+  "file": "assets/models/H_pengawas/mip/H_pekerja_mip_wanita-jilbab_v01.glb",
+  "status": "tersedia"
+ },
+ "pekerja_mip_pria_lengan_gulung": {
+  "grup": "H",
+  "dasar": "pekerja",
+  "perusahaan": "mip",
+  "skala": 1,
+  "file": "assets/models/H_pengawas/mip/H_pekerja_mip_pria-lengan-gulung_v01.glb",
+  "status": "tersedia"
+ },
+ "pekerja_mip_pria_baju_dimasukkan": {
+  "grup": "H",
+  "dasar": "pekerja",
+  "perusahaan": "mip",
+  "skala": 1,
+  "file": "assets/models/H_pengawas/mip/H_pekerja_mip_pria-baju-dimasukkan_v01.glb",
+  "status": "tersedia"
+ },
+ "pekerja_mip_wanita_baju_keluar": {
+  "grup": "H",
+  "dasar": "pekerja",
+  "perusahaan": "mip",
+  "skala": 1,
+  "file": "assets/models/H_pengawas/mip/H_pekerja_mip_wanita-baju-keluar_v01.glb",
   "status": "tersedia"
  }
 }
