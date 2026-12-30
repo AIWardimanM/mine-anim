@@ -1,1 +1,16 @@
-{"perusahaan":"mip","rompi":"","baju":"","celana":"","helm":{"pengawas":""},"model":"","sumber":""}
+{
+ "perusahaan": "mip",
+ "rompi": "#c8141e",
+ "baju": "#c8141e",
+ "celana": "#1c2a44",
+ "helm": {
+  "putih": "#f4f4f4",
+  "kuning": "#f5c518",
+  "merah": "#c8102e",
+  "hijau": "#168a45",
+  "biru": "#1565c0",
+  "pengawas": "#f4f4f4"
+ },
+ "sepatu": "Cheetah 2288 C coklat tua",
+ "sumber": "lembar seragam dari pengguna; kode warna perkiraan"
+}
